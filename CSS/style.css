@@ -1,0 +1,65 @@
+h1{
+    color: black;
+}
+h2{
+    color: aqua;
+}
+h3{
+    color: cadetblue;
+}
+h4{
+    color: rgb(127, 178, 255);
+}
+.one{
+    color: black;
+}
+.two{
+    color: red;
+}
+p{
+    color: chartreuse;
+}
+.p1{
+    color: green;
+}
+div{
+    background-color: skyblue;
+    text-align: justify;
+    /* padding-top: 50px;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px; */
+    padding: 20px 10px 20px 10px;
+    margin: 10px 15px 10px 15px;
+}
+
+.five{
+    background: greenyellow;
+    display: block;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+}
+.six{
+    background: yellowgreen;
+    display: inline-block;
+    padding: 20px;
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+.seven{
+    background: skyblue;
+    display: block;
+    padding: 50px;
+    margin: 0 auto;
+    width: 75%;
+    text-align: center;
+}
+button{
+    background-color: olive;
+    padding: 10px;
+    display: block;
+    text-align: center;
+}
